@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>SKY TYPE</title>
+</head>
+<body>
+    <main class="page">
+        <section class="hero">
+            <h1 class="logo"><img src="svg/logo.svg" alt="SKY TYPE" /></h1>
+        </section>
+
+        <section class="capture-block">
+            <div class="capture" id="capture">
+                <video id="camera" autoplay playsinline muted></video>
+                <canvas id="overlay"></canvas>
+
+                <aside class="layer-panel" id="layer-panel"></aside>
+
+                <section class="cross-panel" id="cross-panel">
+                    <div class="cross-slot up" data-dir="up"></div>
+                    <div class="cross-slot right" data-dir="right"></div>
+                    <div class="cross-slot down" data-dir="down"></div>
+                    <div class="cross-slot left" data-dir="left"></div>
+                    <div class="cross-slot center" data-dir="center"></div>
+                </section>
+            </div>
+        </section>
+
+        <section class="info-row">
+            <p id="camera-state" class="state">カメラ初期化中...</p>
+            <p id="gesture-state" class="state">ジェスチャー待機中</p>
+            <div id="typed-text" class="typed"></div>
+            <p id="warning" class="help warn"></p>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
